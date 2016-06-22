@@ -47,7 +47,7 @@ So you need to offset your drawing by the position of the view.
     void MyView::draw (CDrawContext* context) override
     {
       auto viewPos = getViewSize ().getTopLeft ();
-      CDrawContext::Transform (*context, CGraphicsTransform ().translate (viewPos));
+      CDrawContext::Transform t (*context, CGraphicsTransform ().translate (viewPos));
 
       context->setFrameColor (kGreenColor);
       context->drawLine (CPoint (0,0), CPoint (10, 10));
